@@ -1,8 +1,14 @@
-# React + Vite
+# Auth System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A comprehensive authentication system demonstration.
 
-Currently, two official plugins are available:
+## Features
+- User signup and login.
+- Token-based authentication (JWT or similar).
+- Protected routes and session management.
+- Dynamic UI changes for authenticated users.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Getting Started
+1. Clone the repository.
+2. Run `npm install`.
+3. Run `npm run dev`.
